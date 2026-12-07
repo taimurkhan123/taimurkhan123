@@ -22,22 +22,30 @@ I'm Taimur Khan, a Computer Science student focused on full-stack development an
 - 🐍 Using Python to experiment with AI-powered applications.
 - 🗄️ Developing my backend and database engineering skills.
 - 🤝 Open to software engineering internships, freelance work, and meaningful collaborations.
-🧰 Technologies & Tools
-These are the languages, frameworks, databases, and developer tools I have used in projects or learning.
-Frontend Development
-Tools for building the parts of a website users see and interact with.
+🛠️ Tech Stack
+The technologies below are grouped by the kind of work they help me do. The logos are clickable-free visual references; the headings explain each category.
+1. Programming Languages
+Languages I use to write application logic and build software.
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS and Bootstrap logos">
-</div>Backend & Databases
-Tools for creating APIs, handling server-side logic, and storing application data.
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" alt="HTML, CSS, JavaScript and Python logos">
+</div>2. Frontend Development
+Technologies for building the visual interface and interactive experience users see in a website.
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL and Prisma logos">
-</div>AI & Programming
-Languages and concepts I use while exploring AI-powered applications.
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" alt="React, Tailwind CSS and Bootstrap logos">
+</div>3. Backend Development
+Technologies for server-side code, APIs, and application functionality.
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python logo">
-</div>Developer Tools
-Tools I use to write code, test APIs, manage source control, and deploy projects.
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express logos">
+</div>4. Databases & ORM
+Tools for storing, querying, and managing application data.
+<div align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma&theme=dark" alt="MongoDB, PostgreSQL and Prisma logos">
+</div>5. AI & Generative AI
+Areas I am exploring to build applications that can work with documents, language models, and AI-assisted workflows.
+
+Generative AI · Retrieval-Augmented Generation (RAG) · Large Language Models · Agentic AI
+6. Developer Tools & Deployment
+Tools I use to write code, manage versions, test APIs, and publish web projects.
 <div align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify&theme=dark" alt="Git, GitHub, VS Code, Postman and Netlify logos">
 </div>🚀 Featured Projects
@@ -69,23 +77,22 @@ Tech used: Python · RAG · LLMs
 
 <div align="center">
 <a href="https://github.com/taimurkhan123?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_GitHub_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore all GitHub repositories"></a>
-</div>🎯 Currently Learning & Exploring
-This section highlights the areas I am working to improve, rather than claiming mastery of every technology.
+</div>📚 Currently Learning
+This section highlights the areas I am working to improve.
 Area	What I am exploring
-Backend Engineering	REST APIs, authentication, server-side development
-Applied AI	RAG, LLMs, document-based question answering, agentic workflows
-Database Development	PostgreSQL, Prisma ORM, data modeling
+Backend Engineering	REST APIs, authentication, and server-side development
+Applied AI	RAG, LLMs, document-based question answering, and agentic workflows
+Database Development	PostgreSQL, Prisma ORM, and data modeling
 Full-Stack Development	Connecting frontend, backend, and databases into complete applications
 
 
-📊 GitHub Statistics
-These cards summarize activity from my GitHub account. The first card shows contribution and repository statistics; the second shows the languages detected in my public repositories.
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=taimurkhan123&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="49%" alt="Taimur Khan GitHub statistics">
+📈 GitHub Profile
+The live GitHub profile is the most reliable place to view my contribution graph, pinned repositories, and repository language breakdown. I have removed the external statistics and top-language image cards because their image service was returning “Error Fetching Resource.”
+<div align="center">
+<a href="https://github.com/taimurkhan123"><img src="https://img.shields.io/badge/Visit_My_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile"></a>
 
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=taimurkhan123&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&cache_seconds=86400" width="49%" alt="Most used languages in Taimur Khan's public repositories"></div>Note: GitHub statistic cards are provided by an external image service. If they temporarily fail to load, the service may be rate-limited or unavailable; the cards are not generated by GitHub itself.
-
-🤝 Let's Connect
+<a href="https://github.com/taimurkhan123?tab=repositories"><img src="https://img.shields.io/badge/View_My_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View my repositories"></a>
+</div>🤝 Let's Connect
 Have an opportunity, project idea, or a reason to collaborate? Feel free to reach out.
 <div align="center">
 <a href="https://www.linkedin.com/in/taimur-khan123/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
