@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <!-- Clean, Reliable Typing Animation -->
+  <!-- Typing Animation -->
   <a href="https://github.com/taimurkhan123">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Taimur+Khan+%F0%9F%91%8B;Full-Stack+MERN+Developer+%F0%9F%9A%80;Agentic+AI+Systems+Builder+%E2%9A%A1;TypeScript+%26+Python+Engineer+%F0%9F%94%B7" alt="Typing SVG" />
   </a>
@@ -39,15 +39,28 @@
 
 ### 🛠️ Tech Stack
 
-<div align="center">
-
-  <!-- Frontend & Languages -->
-  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,react,tailwind&perline=7" alt="Frontend & Languages" />
-  <br/>
-  <!-- Backend, Databases & Tools -->
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,postman,netlify&perline=7" alt="Backend & Tools" />
-
-</div>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h4>🎨 Frontend</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="Frontend Stack" />
+    </td>
+    <td align="center" width="50%">
+      <h4>⚙️ Backend & Database</h4>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend Stack" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h4>🤖 AI & Languages</h4>
+      <img src="https://skillicons.dev/icons?i=python,ts,js" alt="AI and Languages" />
+    </td>
+    <td align="center" width="50%">
+      <h4>🧰 Tools & Deployment</h4>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify" alt="Tools Stack" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -98,7 +111,7 @@
 
 <div align="center">
 
-  <!-- GitHub Stats & Top Languages Side-by-Side -->
+  <!-- GitHub Stats & Top Languages -->
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=taimurkhan123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Taimur's GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taimurkhan123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 
@@ -109,8 +122,12 @@
 
   <br/><br/>
 
-  <!-- Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=taimurkhan123&theme=tokyo-night&bg_color=0D1117&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
+  <!-- Self-Hosted Contribution Snake Animation (Zero 402 Errors) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taimurkhan123/taimurkhan123/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taimurkhan123/taimurkhan123/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/taimurkhan123/taimurkhan123/output/github-contribution-grid-snake-dark.svg" width="95%" />
+  </picture>
 
 </div>
 
